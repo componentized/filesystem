@@ -486,7 +486,7 @@ version = "0.1.0"
 dependencies = [
  "heck",
  "wit-bindgen",
- "wit-parser 0.263.0",
+ "wit-parser 0.264.0",
 ]
 
 [[package]]
